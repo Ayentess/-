@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="蓝桥杯算法/蓝桥杯算法.vcxproj" Id="eef8cb37-a4f5-4acc-aecf-b8a074255b98" />
+</Solution>
